@@ -1,0 +1,120 @@
+{
+  "softwareId": "easytier",
+  "updatedAt": "2026-12-26T19:54:17Z",
+  "platforms": [
+    {
+      "platform": "Linux",
+      "version": "v2.7.2",
+      "releaseDate": "2026-12-23",
+      "officialUrl": "https://github.com/EasyTier/EasyTier/releases/tag/v2.7.2",
+      "packages": [
+        {
+          "architecture": "aarch64 (appimage)",
+          "links": [
+            {
+              "type": "direct",
+              "label": "easytier-gui_2.7.2_aarch64.AppImage",
+              "url": "https://github.com/EasyTier/EasyTier/releases/download/v2.7.2/easytier-gui_2.7.2_aarch64.AppImage"
+            }
+          ]
+        },
+        {
+          "architecture": "aarch64 (rpm)",
+          "links": [
+            {
+              "type": "direct",
+              "label": "easytier-gui-2.7.2-1.aarch64.rpm",
+              "url": "https://github.com/EasyTier/EasyTier/releases/download/v2.7.2/easytier-gui-2.7.2-1.aarch64.rpm"
+            }
+          ]
+        },
+        {
+          "architecture": "arm64 (deb)",
+          "links": [
+            {
+              "type": "direct",
+              "label": "easytier-gui_2.7.2_arm64.deb",
+              "url": "https://github.com/EasyTier/EasyTier/releases/download/v2.7.2/easytier-gui_2.7.2_arm64.deb"
+            }
+          ]
+        },
+        {
+          "architecture": "x64 (appimage)",
+          "links": [
+            {
+              "type": "direct",
+              "label": "easytier-gui_2.7.2_amd64.AppImage",
+              "url": "https://github.com/EasyTier/EasyTier/releases/download/v2.7.2/easytier-gui_2.7.2_amd64.AppImage"
+            }
+          ]
+        },
+        {
+          "architecture": "x64 (deb)",
+          "links": [
+            {
+              "type": "direct",
+              "label": "easytier-gui_2.7.2_amd64.deb",
+              "url": "https://github.com/EasyTier/EasyTier/releases/download/v2.7.2/easytier-gui_2.7.2_amd64.deb"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "Windows",
+      "version": "v2.7.2",
+      "releaseDate": "2026-12-23",
+      "officialUrl": "https://github.com/EasyTier/EasyTier/releases/tag/v2.7.2",
+      "packages": [
+        {
+          "architecture": "arm64",
+          "links": [
+            {
+              "type": "direct",
+              "label": "easytier-gui_2.7.2_arm64-setup.exe",
+              "url": "https://github.com/EasyTier/EasyTier/releases/download/v2.7.2/easytier-gui_2.7.2_arm64-setup.exe"
+            }
+          ]
+        },
+        {
+          "architecture": "x64",
+          "links": [
+            {
+              "type": "direct",
+              "label": "easytier-gui_2.7.2_x64-setup.exe",
+              "url": "https://github.com/EasyTier/EasyTier/releases/download/v2.7.2/easytier-gui_2.7.2_x64-setup.exe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "macOS",
+      "version": "v2.7.2",
+      "releaseDate": "2026-12-23",
+      "officialUrl": "https://github.com/EasyTier/EasyTier/releases/tag/v2.7.2",
+      "packages": [
+        {
+          "architecture": "arm64",
+          "links": [
+            {
+              "type": "direct",
+              "label": "easytier-gui_2.7.2_aarch64.dmg",
+              "url": "https://github.com/EasyTier/EasyTier/releases/download/v2.7.2/easytier-gui_2.7.2_aarch64.dmg"
+            }
+          ]
+        },
+        {
+          "architecture": "x64",
+          "links": [
+            {
+              "type": "direct",
+              "label": "easytier-gui_2.7.2_x64.dmg",
+              "url": "https://github.com/EasyTier/EasyTier/releases/download/v2.7.2/easytier-gui_2.7.2_x64.dmg"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

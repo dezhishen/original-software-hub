@@ -1,0 +1,136 @@
+{
+  "softwareId": "tencent-meeting",
+  "updatedAt": "2026-12-26T19:54:17Z",
+  "platforms": [
+    {
+      "platform": "Android",
+      "version": "3.50.0.441",
+      "releaseDate": "2026-12-14",
+      "officialUrl": "https://meeting.tencent.com/download/",
+      "packages": [
+        {
+          "architecture": "arm64",
+          "links": [
+            {
+              "type": "direct",
+              "label": "腾讯会议 Android (apk)",
+              "url": "https://updatecdn.meeting.qq.com/cos/40e53f41a0883997030daf47d365ac7a/TencentMeeting_0300000000_3.50.0.449.publish.officialwebsite.apk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "Linux",
+      "version": "3.50.0.441",
+      "releaseDate": "2026-12-14",
+      "officialUrl": "https://meeting.tencent.com/download/",
+      "packages": [
+        {
+          "architecture": "arm64",
+          "links": [
+            {
+              "type": "direct",
+              "label": "腾讯会议 Linux arm64 (deb)",
+              "url": "https://updatecdn.meeting.qq.com/cos/c06d6bc4a3370dbfb2f43bbc6ff8969e/TencentMeeting_0300000000_3.26.10.401_arm64_default.publish.officialwebsite.deb"
+            }
+          ]
+        },
+        {
+          "architecture": "loongarch64",
+          "links": [
+            {
+              "type": "direct",
+              "label": "腾讯会议 Linux loongarch64 (deb)",
+              "url": "https://updatecdn.meeting.qq.com/cos/399aded330e344aa1327064170be86e8/TencentMeeting_0300000000_3.26.10.401_loongarch64_default.publish.officialwebsite.deb"
+            }
+          ]
+        },
+        {
+          "architecture": "x64",
+          "links": [
+            {
+              "type": "direct",
+              "label": "腾讯会议 Linux x64 (deb)",
+              "url": "https://updatecdn.meeting.qq.com/cos/72e0e0023e1d1e6d4123fba28821aea1/TencentMeeting_0300000000_3.26.10.401_x86_64_default.publish.officialwebsite.deb"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "Windows",
+      "version": "3.50.0.441",
+      "releaseDate": "2026-12-14",
+      "officialUrl": "https://meeting.tencent.com/download/",
+      "packages": [
+        {
+          "architecture": "x64",
+          "links": [
+            {
+              "type": "direct",
+              "label": "腾讯会议 x64 安装包 (exe)",
+              "url": "https://updatecdn.meeting.qq.com/cos/95d008a86700804484d09909d359e00a/TencentMeeting_0300000000_3.50.0.441_x86_64.publish.officialwebsite.exe"
+            }
+          ]
+        },
+        {
+          "architecture": "x86",
+          "links": [
+            {
+              "type": "direct",
+              "label": "腾讯会议 安装包 (exe)",
+              "url": "https://updatecdn.meeting.qq.com/cos/bd0346e14e8affa2d5d99b00e622ee1b/TencentMeeting_0300000000_3.50.0.441.publish.officialwebsite.exe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "iOS / iPadOS",
+      "version": "3.50.0.441",
+      "releaseDate": "2026-12-14",
+      "officialUrl": "https://meeting.tencent.com/download/",
+      "packages": [
+        {
+          "architecture": "universal",
+          "links": [
+            {
+              "type": "store",
+              "label": "App Store",
+              "url": "https://itunes.apple.com/cn/app/id1484048379"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "macOS",
+      "version": "3.50.0.441",
+      "releaseDate": "2026-12-14",
+      "officialUrl": "https://meeting.tencent.com/download/",
+      "packages": [
+        {
+          "architecture": "arm64",
+          "links": [
+            {
+              "type": "direct",
+              "label": "腾讯会议 macOS Apple 芯片 (dmg)",
+              "url": "https://updatecdn.meeting.qq.com/cos/56832c6f3b6245f9827f9ca0c8c296ec/TencentMeeting_0300000000_3.50.0.440.publish.arm64.officialwebsite.dmg"
+            }
+          ]
+        },
+        {
+          "architecture": "x64",
+          "links": [
+            {
+              "type": "direct",
+              "label": "腾讯会议 macOS Intel (dmg)",
+              "url": "https://updatecdn.meeting.qq.com/cos/b290fe4ddc0fee50c5b235ed79e73dbb/TencentMeeting_0300000000_3.50.0.440.publish.x86_64.officialwebsite.dmg"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
