@@ -1,0 +1,24 @@
+{
+  "softwareId": "tencent-pc-manager",
+  "updatedAt": "2027-01-02T11:14:30Z",
+  "platforms": [
+    {
+      "platform": "Windows",
+      "version": "latest",
+      "releaseDate": "2027-01-02",
+      "officialUrl": "https://guanjia.qq.com",
+      "packages": [
+        {
+          "architecture": "x64",
+          "links": [
+            {
+              "type": "webpage",
+              "label": "腾讯电脑管家下载",
+              "url": "https://guanjia.qq.com/download.html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

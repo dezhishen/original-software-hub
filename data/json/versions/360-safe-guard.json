@@ -1,0 +1,24 @@
+{
+  "softwareId": "360-safe-guard",
+  "updatedAt": "2027-01-02T11:14:30Z",
+  "platforms": [
+    {
+      "platform": "Windows",
+      "version": "latest",
+      "releaseDate": "2027-01-02",
+      "officialUrl": "https://www.360.com",
+      "packages": [
+        {
+          "architecture": "x64",
+          "links": [
+            {
+              "type": "direct",
+              "label": "360 安全卫士安装包",
+              "url": "https://dl.360.cn/setup.exe"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
